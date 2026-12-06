@@ -48,6 +48,12 @@ jobs:
       - name: Build bilingual site
         run: python scripts/build_site.py
 
+      - name: Install Korean fonts for PDF rendering
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          fc-list | grep -ci "Noto Serif CJK"
+
       - name: Render Korean and English PDFs
         run: python scripts/render_pdfs.py
 

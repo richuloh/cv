@@ -639,7 +639,9 @@ html[lang="en"] .disclosure-trigger[aria-expanded="true"]::after { content: "Clo
   :root { --date-col: 37mm; }
   html { scroll-padding-top: 0; }
   body, body * { color: #000 !important; background: transparent !important; box-shadow: none !important; letter-spacing: 0 !important; }
-  body { font-family: "Times New Roman", Times, "Noto Serif KR", serif; font-size: 10.5pt; line-height: 1.32; }
+  /* "Noto Serif CJK KR" is the system font installed on the CI runner; it comes first so the
+     PDF never depends on lazily loaded webfont subsets. "Noto Serif KR" is the webfont fallback. */
+  body { font-family: "Times New Roman", Times, "Noto Serif CJK KR", "Noto Serif KR", "Batang", serif; font-size: 10.5pt; line-height: 1.32; }
   body *, .publication-title, .intro-section > h2, .section-heading h2 { font-family: inherit; }
   a { text-decoration: none; }
   p, h1, h2, h3, ol, ul, dl { margin: 0; }
