@@ -112,8 +112,23 @@ def render_publication_item(work: dict[str, Any], is_lead: bool, star_label: str
     if pmid.get("value"):
         pmid_url = e(pmid.get("url") or f'https://pubmed.ncbi.nlm.nih.gov/{pmid["value"]}')
         meta.append(f'<a class="badge" href="{pmid_url}" target="_blank" rel="noopener">PubMed</a>')
+    citation_parts = []
+    if authors:
+        citation_parts.append(f"{authors}.")
+    if title:
+        citation_parts.append(f"{title.rstrip('.')}.")
+    if journal:
+        citation_parts.append(f"<em>{journal}</em>.")
+    if year:
+        citation_parts.append(f"{year}.")
+    if doi.get("value"):
+        citation_parts.append(f'<a href="{doi_url}">doi:{e(doi["value"])}</a>')
+    elif pmid.get("value"):
+        citation_parts.append(f'<a href="{pmid_url}">PMID: {e(pmid["value"])}</a>')
+    citation = " ".join(citation_parts)
     return f"""<li class="publication-item">
-      <div>
+      <p class="publication-citation" aria-hidden="true">{citation}</p>
+      <div class="publication-screen">
         <h3 class="publication-title">{title_markup}</h3>
         {author_line}
         {venue_line}
@@ -157,7 +172,7 @@ def project_list(items: list[dict[str, str]]) -> str:
         detail_html = f'<p>{e(detail)}</p>' if detail else ""
         rows.append(
             f"""<li class="project-item">
-              <span class="item-meta">{e(item.get('period'))} · {e(item.get('role'))}</span>
+              <span class="item-meta"><span class="meta-period">{e(item.get('period'))}</span><span class="meta-sep"> · </span><span class="meta-role">{e(item.get('role'))}</span></span>
               <h3>{e(item.get('title'))}</h3>
               <p>{e(item.get('sponsor'))}</p>
               {detail_html}
@@ -187,8 +202,15 @@ def presentation_list(items: list[dict[str, str]]) -> str:
     for item in items:
         dates = item.get("dates")
         dates_html = f'<p class="item-meta pres-dates">{e(dates)}</p>' if dates else ""
+        print_tail = "; ".join(e(part) for part in (item.get("venue"), dates) if part)
+        print_type = f' <span class="pres-print-type">({e(item.get("type"))})</span>' if item.get("type") else ""
+        print_line = (
+            f'<p class="pres-print" aria-hidden="true"><span class="pres-print-year">{e(item.get("year"))}</span>'
+            f'<span class="pres-print-body">{e(str(item.get("title") or "").rstrip("."))}. {print_tail}.{print_type}</span></p>'
+        )
         rows.append(
             f"""<li class="presentation-item">
+              {print_line}
               <button class="disclosure-trigger" type="button" aria-expanded="false" data-disclosure>
                 <span class="item-meta">{e(item.get('year'))} · {e(item.get('type'))}</span>
                 <span class="item-venue-line">{e(item.get('venue'))}</span>
@@ -223,6 +245,24 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
     email_links = "<br>".join(
         f'<a href="mailto:{e(email)}">{e(email)}</a>' for email in profile["contact"].get("emails", [])
     )
+    updated_text = (
+        f"작성일: {generated.year}년 {generated.month}월 {generated.day}일"
+        if is_ko
+        else f"Updated: {generated.day} {generated.strftime('%B %Y')}"
+    )
+    print_emails = ", ".join(e(email) for email in profile["contact"].get("emails", []))
+    scholar_url = str(profile["links"].get("google_scholar") or "")
+    print_header = f"""<header class="print-header" aria-hidden="true">
+      <p class="print-updated">{e(updated_text)}</p>
+      <p class="print-doc-title">{'이력서 (Curriculum Vitae)' if is_ko else 'Curriculum Vitae'}</p>
+      <p class="print-name">{e(cv['name'])}</p>
+      <p class="print-name-secondary">{e(cv['name_secondary'])}</p>
+      <p class="print-role">{e(cv['role'])}</p>
+      {'' if is_ko else f'<p class="print-role">{e(cv["affiliation"])}</p>'}
+      <p class="print-contact">{e(address)}</p>
+      <p class="print-contact">{'이메일' if is_ko else 'E-mail'}: {print_emails}</p>
+      <p class="print-contact">ORCID: {e(profile['orcid_id'])} · Google Scholar: {e(scholar_url.replace('https://', ''))}</p>
+    </header>"""
     research_label = "연구 분야" if is_ko else "Research interests"
     focus = " · ".join(e(item) for item in cv.get("focus", []))
     show_photo = profile.get("site", {}).get("show_photo", True)
@@ -314,6 +354,7 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
   </header>
 
   <main id="main" class="page-shell">
+    {print_header}
     <div class="academic-layout">
       <aside class="author-profile" aria-label="{e(labels['contact'])}">
         {portrait}
