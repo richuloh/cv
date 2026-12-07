@@ -53,11 +53,11 @@ def validate_orcid(orcid_id: str) -> None:
         raise ValueError(f"Invalid ORCID checksum: {orcid_id}")
 
 
-def fetch_json(url: str, user_agent: str, attempts: int = 3) -> dict[str, Any]:
+def fetch_json(url: str, user_agent: str, attempts: int = 3, accept: str = "application/vnd.orcid+json") -> dict[str, Any]:
     request = Request(
         url,
         headers={
-            "Accept": "application/vnd.orcid+json",
+            "Accept": accept,
             "User-Agent": user_agent,
         },
     )
@@ -144,7 +144,7 @@ def normalize_work(summary: dict[str, Any], detail: dict[str, Any]) -> dict[str,
 def crossref_authors(doi: str, user_agent: str) -> list[dict[str, str]]:
     """Author list from Crossref, used only when the ORCID copy of a work carries no contributors."""
     try:
-        message = fetch_json(f"{CROSSREF_ROOT}/{quote(doi, safe='/')}", user_agent, attempts=2).get("message") or {}
+        message = fetch_json(f"{CROSSREF_ROOT}/{quote(doi, safe='/')}", user_agent, attempts=2, accept="application/json").get("message") or {}
     except (HTTPError, URLError, TimeoutError, json.JSONDecodeError):
         return []
     result = []
