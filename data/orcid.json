@@ -7,7 +7,7 @@
     "family": "Oh",
     "credit": ""
   },
-  "last_synced_utc": "2026-12-07T01:24:23Z",
+  "last_synced_utc": "2026-12-07T01:25:54Z",
   "record_last_modified_utc": "2026-12-06T21:54:54.330000Z",
   "works": [
     {
@@ -342,32 +342,22 @@
       "type": "journal-article",
       "date": {
         "year": "2026",
-        "month": "11",
-        "day": "25"
+        "month": "09",
+        "day": "17"
       },
       "contributors": [
+        {
+          "name": "Boa Jang",
+          "role": "author",
+          "sequence": ""
+        },
         {
           "name": "Richul Oh",
           "role": "author",
           "sequence": ""
         },
         {
-          "name": "Myeongkyun Kang",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Areum Jeong",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Seung Woo Choi",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Eun Kyoung Lee",
+          "name": "Tae-Hoon Lee",
           "role": "author",
           "sequence": ""
         },
@@ -377,43 +367,38 @@
           "sequence": ""
         },
         {
-          "name": "Kihwang Lee",
+          "name": "Hyuk Jin Choi",
           "role": "author",
           "sequence": ""
         },
         {
-          "name": "Un Chul Park",
+          "name": "Jinwook Choi",
           "role": "author",
           "sequence": ""
         },
         {
-          "name": "Min Sagong",
+          "name": "Young-Gon Kim",
           "role": "author",
           "sequence": ""
         },
         {
-          "name": "Sang Hyun Park",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Kyu Hyung Park",
+          "name": "Kunho Bae",
           "role": "author",
           "sequence": ""
         }
       ],
       "external_ids": {
         "doi": {
-          "value": "10.1007/s00417-026-07613-6",
-          "url": "https://doi.org/10.1007/s00417-026-07613-6"
+          "value": "10.1007/s11357-026-02538-8",
+          "url": "https://doi.org/10.1007/s11357-026-02538-8"
         },
         "wosuid": {
           "value": "WOS:001877656500001",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001877656500001"
         },
         "issn": {
-          "value": "1435-702X",
-          "url": "https://portal.issn.org/resource/ISSN/1435-702X"
+          "value": "2509-2723",
+          "url": "https://portal.issn.org/resource/ISSN/2509-2723"
         }
       },
       "url": "https://doi.org/10.1007/s11357-026-02538-8",
@@ -428,23 +413,18 @@
       ]
     },
     {
-      "put_code": 235770355,
-      "title": "Injectable nanocatalytic implants with minimally invasive scleral fixation for retinal protection against redox imbalance-mediated injury",
-      "journal": "Journal of Nanobiotechnology",
+      "put_code": 227258666,
+      "title": "Evaluating an AI-assisted triage workflow for retinal diseases",
+      "journal": "PLOS Digital Health",
       "type": "journal-article",
       "date": {
         "year": "2026",
-        "month": "11",
-        "day": "21"
+        "month": "09",
+        "day": "15"
       },
       "contributors": [
         {
-          "name": "Suji Choi",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Mi Ran Choi",
+          "name": "Doohyun Park",
           "role": "author",
           "sequence": ""
         },
@@ -454,7 +434,7 @@
           "sequence": ""
         },
         {
-          "name": "Hyunmin Na",
+          "name": "Jihyeon Baek",
           "role": "author",
           "sequence": ""
         },
@@ -536,23 +516,23 @@
           "sequence": ""
         },
         {
-          "name": "Seung Woo Choi",
+          "name": "Chang Ki Yoon",
           "role": "author",
           "sequence": ""
         }
       ],
       "external_ids": {
         "doi": {
-          "value": "10.1186/s12951-026-05283-4",
-          "url": "https://doi.org/10.1186/s12951-026-05283-4"
+          "value": "10.1007/s10278-026-02259-6",
+          "url": "https://doi.org/10.1007/s10278-026-02259-6"
         },
         "wosuid": {
           "value": "WOS:001876075300001",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001876075300001"
         },
         "issn": {
-          "value": "1477-3155",
-          "url": "https://portal.issn.org/resource/ISSN/1477-3155"
+          "value": "2948-2933",
+          "url": "https://portal.issn.org/resource/ISSN/2948-2933"
         }
       },
       "url": "https://doi.org/10.1007/s10278-026-02259-6",
@@ -567,63 +547,23 @@
       ]
     },
     {
-      "put_code": 235770365,
-      "title": "Two-dimensional inner- and outer-retinal OCT phenotyping in X-linked retinoschisis: cross-sectional associations with visual acuity",
-      "journal": "BMC Ophthalmology",
+      "put_code": 225972543,
+      "title": "Nationwide Analysis of Eye-Related Emergency Department Visits in South Korea: NEDIS-EYE REPORT 1",
+      "journal": "Ophthalmic Epidemiology",
       "type": "journal-article",
       "date": {
         "year": "2026",
-        "month": "10",
-        "day": "13"
+        "month": "09",
+        "day": "03"
       },
       "contributors": [
-        {
-          "name": "Seok Jae Lee",
-          "role": "author",
-          "sequence": ""
-        },
         {
           "name": "Richul Oh",
           "role": "author",
           "sequence": ""
         },
         {
-          "name": "Hyun Chul Jeong",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Seung Woo Choi",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Eun Kyoung Lee",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Dong Hyun Jo",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Chang Ki Yoon",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Un Chul Park",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Kihwang Lee",
-          "role": "author",
-          "sequence": ""
-        },
-        {
-          "name": "Jeong Hun Kim",
+          "name": "Seoyoon Choi",
           "role": "author",
           "sequence": ""
         },
@@ -631,20 +571,25 @@
           "name": "Kyu Hyung Park",
           "role": "author",
           "sequence": ""
+        },
+        {
+          "name": "Sang Jun Park",
+          "role": "author",
+          "sequence": ""
         }
       ],
       "external_ids": {
         "doi": {
-          "value": "10.1186/s12886-026-05409-0",
-          "url": "https://doi.org/10.1186/s12886-026-05409-0"
+          "value": "10.1080/09286586.2026.2659618",
+          "url": "https://doi.org/10.1080/09286586.2026.2659618"
         },
         "wosuid": {
           "value": "WOS:001811109800001",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001811109800001"
         },
         "issn": {
-          "value": "1471-2415",
-          "url": "https://portal.issn.org/resource/ISSN/1471-2415"
+          "value": "1744-5086",
+          "url": "https://portal.issn.org/resource/ISSN/1744-5086"
         }
       },
       "url": "https://doi.org/10.1080/09286586.2026.2659618",
@@ -781,146 +726,6 @@
         "Multidisciplinary Digital Publishing Institute",
         "Web of Science"
       ]
-    },
-    {
-      "put_code": 235770570,
-      "title": "Nationwide Analysis of Eye-Related Emergency Department Visits in South Korea: NEDIS-EYE REPORT 1",
-      "journal": "OPHTHALMIC EPIDEMIOLOGY",
-      "type": "journal-article",
-      "date": {
-        "year": "2026",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1080/09286586.2026.2659618",
-          "url": "https://doi.org/10.1080/09286586.2026.2659618"
-        },
-        "wosuid": {
-          "value": "WOS:001811109800001",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001811109800001"
-        }
-      },
-      "url": "https://doi.org/10.1080/09286586.2026.2659618",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770571,
-      "title": "MM-Fundus-CLIP:Development of a Multi-Modality Fundus Foundation Model Leveraging Larg Language Model and Contrastive Language-ImagePretraining",
-      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
-      "type": "journal-article",
-      "date": {
-        "year": "2026",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "wosuid": {
-          "value": "WOS:001886824000019",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001886824000019"
-        }
-      },
-      "url": "",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770568,
-      "title": "Evaluating an AI-assisted triage workflow for retinal diseases",
-      "journal": "PLOS DIGITAL HEALTH",
-      "type": "journal-article",
-      "date": {
-        "year": "2026",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1371/journal.pdig.0001700",
-          "url": "https://doi.org/10.1371/JOURNAL.PDIG.0001700"
-        },
-        "wosuid": {
-          "value": "WOS:001876426400006",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001876426400006"
-        }
-      },
-      "url": "https://doi.org/10.1371/JOURNAL.PDIG.0001700",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770565,
-      "title": "Effect of Adjunctive Topical Cyclosporine A on Ocular Surface Recovery after Pars Plana Vitrectomy: A Prospective Randomized Trial",
-      "journal": "OPHTHALMOLOGY AND THERAPY",
-      "type": "journal-article",
-      "date": {
-        "year": "2026",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1007/s40123-026-01533-8",
-          "url": "https://doi.org/10.1007/S40123-026-01533-8"
-        },
-        "wosuid": {
-          "value": "WOS:001934832400001",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001934832400001"
-        }
-      },
-      "url": "https://doi.org/10.1007/S40123-026-01533-8",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770566,
-      "title": "Deep learning-derived retinal age gap and its associations with lifestyle, systemic, and ocular health in a health screening cohort",
-      "journal": "GEROSCIENCE",
-      "type": "journal-article",
-      "date": {
-        "year": "2026",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1007/s11357-026-02538-8",
-          "url": "https://doi.org/10.1007/S11357-026-02538-8"
-        },
-        "wosuid": {
-          "value": "WOS:001877656500001",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001877656500001"
-        }
-      },
-      "url": "https://doi.org/10.1007/S11357-026-02538-8",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770567,
-      "title": "Automated Deep Learning Framework for Retinal Landmark Detection and Quantitative Retinal Zoning in Ultra-Widefield Fundus Photography",
-      "journal": "JOURNAL OF IMAGING INFORMATICS IN MEDICINE",
-      "type": "journal-article",
-      "date": {
-        "year": "2026",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1007/s10278-026-02259-6",
-          "url": "https://doi.org/10.1007/S10278-026-02259-6"
-        },
-        "wosuid": {
-          "value": "WOS:001876075300001",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001876075300001"
-        }
-      },
-      "url": "https://doi.org/10.1007/S10278-026-02259-6",
-      "source": "Web of Science"
     },
     {
       "put_code": 209976616,
@@ -1166,54 +971,6 @@
       ]
     },
     {
-      "put_code": 235770573,
-      "title": "Predictive modeling of rapid glaucoma progression based on systemic data from electronic medical records",
-      "journal": "SCIENTIFIC REPORTS",
-      "type": "journal-article",
-      "date": {
-        "year": "2025",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1038/s41598-025-97344-1",
-          "url": "https://doi.org/10.1038/S41598-025-97344-1"
-        },
-        "wosuid": {
-          "value": "WOS:001470280000004",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001470280000004"
-        }
-      },
-      "url": "https://doi.org/10.1038/S41598-025-97344-1",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770572,
-      "title": "Deep learning-based automatic image quality assessment in ultra-widefield fundus photographs",
-      "journal": "BMJ OPEN",
-      "type": "journal-article",
-      "date": {
-        "year": "2025",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1136/bmjopen-2025-100058",
-          "url": "https://doi.org/10.1136/BMJOPEN-2025-100058"
-        },
-        "wosuid": {
-          "value": "WOS:001507048700001",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001507048700001"
-        }
-      },
-      "url": "https://doi.org/10.1136/BMJOPEN-2025-100058",
-      "source": "Web of Science"
-    },
-    {
       "put_code": 209976574,
       "title": "Evaluation of prediction errors in nine intraocular lens calculation formulas using an explainable machine learning model.",
       "journal": "BMC ophthalmology",
@@ -1445,16 +1202,47 @@
       ]
     },
     {
-      "put_code": 235770575,
-      "title": "Quantitative microvascular analysis in different stages of retinitis pigmentosa using optical coherence tomography angiography",
-      "journal": "SCIENTIFIC REPORTS",
+      "put_code": 209976526,
+      "title": "Quantitative microvascular analysis in different stages of retinitis pigmentosa using optical coherence tomography angiography.",
+      "journal": "Scientific reports",
       "type": "journal-article",
       "date": {
         "year": "2024",
-        "month": "",
-        "day": ""
+        "month": "02",
+        "day": "26"
       },
-      "contributors": [],
+      "contributors": [
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Bae K",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon CK",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Park UC",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Park KH",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee EK",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
       "external_ids": {
         "doi": {
           "value": "10.1038/s41598-024-55070-0",
@@ -1485,36 +1273,52 @@
       ]
     },
     {
-      "put_code": 235770574,
-      "title": "Prediction of axial length from macular optical coherence tomography using deep learning model",
-      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
+      "put_code": 209976604,
+      "title": "Longer axial length is associated with better prediction for refractive error after sutureless flanged intrascleral fixation of intraocular lens.",
+      "journal": "Eye (London, England)",
       "type": "journal-article",
       "date": {
-        "year": "2024",
-        "month": "",
-        "day": ""
+        "year": "2023",
+        "month": "11",
+        "day": "20"
       },
-      "contributors": [],
-      "external_ids": {
-        "wosuid": {
-          "value": "WOS:001312227706301",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001312227706301"
+      "contributors": [
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Bae K",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon CK",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon CH",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee EK",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee EK",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Park UC",
+          "role": "author",
+          "sequence": ""
         }
-      },
-      "url": "",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770576,
-      "title": "Longer axial length is associated with better prediction for refractive error after sutureless flanged intrascleral fixation of intraocular lens",
-      "journal": "EYE",
-      "type": "journal-article",
-      "date": {
-        "year": "2024",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
+      ],
       "external_ids": {
         "doi": {
           "value": "10.1038/s41433-023-02819-y",
@@ -1753,16 +1557,47 @@
       ]
     },
     {
-      "put_code": 235770578,
-      "title": "Hemisphere opposite to central retinal vascular trunk deviation is earlier affected by glaucomatous damage in primary angle-closure glaucoma",
-      "journal": "ACTA OPHTHALMOLOGICA",
+      "put_code": 209976481,
+      "title": "DETECTION AND LOCALIZATION OF RETINAL BREAKS IN ULTRAWIDEFIELD FUNDUS PHOTOGRAPHY USING a YOLO v3 ARCHITECTURE-BASED DEEP LEARNING MODEL.",
+      "journal": "Retina (Philadelphia, Pa.)",
       "type": "journal-article",
       "date": {
-        "year": "2023",
-        "month": "",
-        "day": ""
+        "year": "2022",
+        "month": "10",
+        "day": "01"
       },
-      "contributors": [],
+      "contributors": [
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Oh BL",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee EK",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Park UC",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yu HG",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon CK",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
       "external_ids": {
         "doi": {
           "value": "10.1097/iae.0000000000003550",
@@ -1851,80 +1686,42 @@
       ]
     },
     {
-      "put_code": 235770579,
-      "title": "Predictive Modeling of Long-Term Glaucoma Progression Based on Systemic Data in the Electronic Medical Record",
-      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
-      "type": "journal-article",
-      "date": {
-        "year": "2022",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "wosuid": {
-          "value": "WOS:000844401306098",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000844401306098"
-        }
-      },
-      "url": "",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770580,
-      "title": "Detection and Localization of Retinal Breaks in Ultra-Widefield Fundus Photography using a YOLO v3 Architecture-Based Deep Learning Model",
-      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
-      "type": "journal-article",
-      "date": {
-        "year": "2022",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "wosuid": {
-          "value": "WOS:000844401300185",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000844401300185"
-        }
-      },
-      "url": "",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770577,
-      "title": "DETECTION AND LOCALIZATION OF RETINAL BREAKS IN ULTRAWIDEFIELD FUNDUS PHOTOGRAPHY USING a YOLO v3 ARCHITECTURE-BASED DEEP LEARNING MODEL",
-      "journal": "RETINA-THE JOURNAL OF RETINAL AND VITREOUS DISEASES",
-      "type": "journal-article",
-      "date": {
-        "year": "2022",
-        "month": "",
-        "day": ""
-      },
-      "contributors": [],
-      "external_ids": {
-        "doi": {
-          "value": "10.1097/iae.0000000000003550",
-          "url": "https://doi.org/10.1097/IAE.0000000000003550"
-        },
-        "wosuid": {
-          "value": "WOS:000855855500016",
-          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000855855500016"
-        }
-      },
-      "url": "https://doi.org/10.1097/IAE.0000000000003550",
-      "source": "Web of Science"
-    },
-    {
-      "put_code": 235770581,
-      "title": "Comparison of ocular biometric measurements in patients with cataract using three swept-source optical coherence tomography devices",
-      "journal": "BMC OPHTHALMOLOGY",
+      "put_code": 209976431,
+      "title": "Comparison of ocular biometric measurements in patients with cataract using three swept-source optical coherence tomography devices.",
+      "journal": "BMC ophthalmology",
       "type": "journal-article",
       "date": {
         "year": "2021",
-        "month": "",
-        "day": ""
+        "month": "01",
+        "day": "27"
       },
-      "contributors": [],
+      "contributors": [
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Oh JY",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Choi HJ",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim MK",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon CH",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
       "external_ids": {
         "doi": {
           "value": "10.1186/s12886-021-01826-5",
@@ -1955,16 +1752,47 @@
       ]
     },
     {
-      "put_code": 235770582,
-      "title": "Optical coherence tomography angiographic findings of lamellar macular hole: comparisons between tractional and degenerative subtypes",
-      "journal": "SCIENTIFIC REPORTS",
+      "put_code": 209976478,
+      "title": "Optical coherence tomography angiographic findings of lamellar macular hole: comparisons between tractional and degenerative subtypes.",
+      "journal": "Scientific reports",
       "type": "journal-article",
       "date": {
         "year": "2020",
-        "month": "",
-        "day": ""
+        "month": "08",
+        "day": "07"
       },
-      "contributors": [],
+      "contributors": [
+        {
+          "name": "Yeo JH",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee JY",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim JG",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon YH",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim YJ",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
       "external_ids": {
         "doi": {
           "value": "10.1038/s41598-020-70254-0",
@@ -1995,16 +1823,47 @@
       ]
     },
     {
-      "put_code": 235770583,
-      "title": "Choroidal Neovascularization Secondary to Central Serous Chorioretinopathy: OCT Angiography Findings and Risk Factors",
-      "journal": "JOURNAL OF OPHTHALMOLOGY",
+      "put_code": 209976436,
+      "title": "Choroidal Neovascularization Secondary to Central Serous Chorioretinopathy: OCT Angiography Findings and Risk Factors.",
+      "journal": "Journal of ophthalmology",
       "type": "journal-article",
       "date": {
         "year": "2020",
-        "month": "",
-        "day": ""
+        "month": "02",
+        "day": "07"
       },
-      "contributors": [],
+      "contributors": [
+        {
+          "name": "Yeo JH",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim YJ",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim JG",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon YH",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee JY",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
       "external_ids": {
         "doi": {
           "value": "10.1155/2020/7217906",
