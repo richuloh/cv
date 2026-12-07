@@ -76,6 +76,8 @@ python -m http.server 8000 --directory dist
 - 논문 제목, 저자, 저널, 출판일, DOI/PubMed 링크
 - 공개 employment/education/qualification 스냅샷
 
+같은 논문이 ORCID에 여러 출처(본인 입력, 출판사, Web of Science, Scopus 등)로 중복 등록되어 있으면 하나로 합치고, 그중 **저자 목록이 가장 온전한 사본**을 사용합니다. Web of Science가 밀어 넣는 사본은 저자 목록이 비어 있어 주저자·공저자 분류를 할 수 없기 때문입니다. 저자 목록이 어디에도 없고 DOI가 있으면 Crossref에서 저자를 가져옵니다. DOI·PMID도 저자 목록도 없는 항목(주로 색인 서비스가 넣는 학회 초록)은 목록에서 제외하고 `data/orcid.json`의 `skipped_works`에 기록합니다.
+
 웹사이트의 경력·학력은 문맥과 번역 품질을 유지하기 위해 수동 CV JSON을 우선 사용합니다. ORCID에 비공개로 설정했거나 아직 등록하지 않은 논문은 자동 목록에 나타나지 않습니다.
 
 ## 프로젝트 구조

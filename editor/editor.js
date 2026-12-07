@@ -172,7 +172,9 @@
     }
 
     works.forEach((work) => {
-      const putCode = String(work.put_code || "");
+      // An override may be stored under any put-code of the work's ORCID group (one per source).
+      const groupCodes = [work.put_code, ...(work.put_codes || [])].map((code) => String(code || "")).filter(Boolean);
+      const putCode = groupCodes.find((code) => overrides[code]) || groupCodes[0] || "";
       if (!putCode) return;
       const auto = isAutoLead(work);
       const override = Object.prototype.hasOwnProperty.call(overrides[putCode] || {}, "lead")

@@ -81,9 +81,17 @@ def author_markup(work: dict[str, Any], is_lead: bool, star_label: str = "") -> 
     return ", ".join(authors)
 
 
+def work_override(work: dict[str, Any], overrides: dict[str, Any]) -> dict[str, Any]:
+    """Manual flags for a work, matched on any ORCID put-code of its group (one per source)."""
+    for put_code in [work.get("put_code"), *(work.get("put_codes") or [])]:
+        override = overrides.get(str(put_code or ""))
+        if override:
+            return override
+    return {}
+
+
 def is_lead_work(work: dict[str, Any], overrides: dict[str, Any]) -> bool:
-    put_code = str(work.get("put_code") or "")
-    override = overrides.get(put_code) or {}
+    override = work_override(work, overrides)
     if "lead" in override:
         return bool(override["lead"])
     contributors = work.get("contributors") or []
@@ -142,8 +150,7 @@ def publication_section(works: list[dict[str, Any]], overrides: dict[str, Any], 
     co_items = []
     for work in works:
         lead = is_lead_work(work, overrides)
-        put_code = str(work.get("put_code") or "")
-        star_label = str((overrides.get(put_code) or {}).get("label") or "") if lead else ""
+        star_label = str(work_override(work, overrides).get("label") or "") if lead else ""
         markup = render_publication_item(work, lead, star_label)
         (lead_items if lead else co_items).append(markup)
 

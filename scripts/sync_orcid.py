@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 
@@ -19,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROFILE_PATH = ROOT / "content" / "profile.json"
 OUTPUT_PATH = ROOT / "data" / "orcid.json"
 API_ROOT = "https://pub.orcid.org/v3.0"
+CROSSREF_ROOT = "https://api.crossref.org/works"
 
 
 def read_json(path: Path) -> dict[str, Any]:
@@ -139,6 +141,45 @@ def normalize_work(summary: dict[str, Any], detail: dict[str, Any]) -> dict[str,
     }
 
 
+def crossref_authors(doi: str, user_agent: str) -> list[dict[str, str]]:
+    """Author list from Crossref, used only when the ORCID copy of a work carries no contributors."""
+    try:
+        message = fetch_json(f"{CROSSREF_ROOT}/{quote(doi, safe='/')}", user_agent, attempts=2).get("message") or {}
+    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError):
+        return []
+    result = []
+    for position, author in enumerate(message.get("author") or []):
+        name = " ".join(part for part in (author.get("given"), author.get("family")) if part) or str(author.get("name") or "")
+        if name.strip():
+            result.append({"name": name.strip(), "role": "author", "sequence": "first" if position == 0 else "additional"})
+    return result
+
+
+def merge_group(versions: list[dict[str, Any]]) -> dict[str, Any]:
+    """Collapse the copies ORCID groups as one work (one per source) into a single entry.
+
+    ORCID lists the copy from the most recently added source first, and some sources
+    (e.g. Web of Science) push copies without an author list. Take the copy with the
+    richest author list so authorship order and per-work overrides stay stable.
+    """
+    best = max(
+        range(len(versions)),
+        key=lambda index: (len(versions[index]["contributors"]), bool(versions[index]["external_ids"].get("doi")), -index),
+    )
+    work = dict(versions[best])
+    merged_ids: dict[str, dict[str, str]] = {}
+    for version in versions:
+        for id_type, value in version["external_ids"].items():
+            merged_ids.setdefault(id_type, value)
+    merged_ids.update(work["external_ids"])
+    work["external_ids"] = merged_ids
+    if not work.get("journal"):
+        work["journal"] = next((version["journal"] for version in versions if version.get("journal")), "")
+    work["put_codes"] = [version["put_code"] for version in versions if version.get("put_code")]
+    work["sources"] = sorted({version["source"] for version in versions if version.get("source")})
+    return work
+
+
 def affiliation_date(item: dict[str, Any], key: str) -> str:
     raw = item.get(key) or {}
     year = nested_value(raw, "year", "value")
@@ -187,7 +228,8 @@ def main() -> int:
     record = fetch_json(record_url, user_agent)
 
     groups = ((record.get("activities-summary") or {}).get("works") or {}).get("group") or []
-    summaries = [group.get("work-summary", [])[0] for group in groups if group.get("work-summary")]
+    grouped = [group.get("work-summary") or [] for group in groups]
+    grouped = [summaries for summaries in grouped if summaries]
 
     def fetch_detail(summary: dict[str, Any]) -> tuple[dict[str, Any], dict[str, Any]]:
         put_code = summary.get("put-code")
@@ -200,12 +242,28 @@ def main() -> int:
             print(f"Warning: using summary for work {put_code}: {error}", file=sys.stderr)
             return summary, {}
 
-    normalized: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=4) as executor:
-        futures = [executor.submit(fetch_detail, summary) for summary in summaries]
-        for future in as_completed(futures):
-            summary, detail = future.result()
-            normalized.append(normalize_work(summary, detail))
+        details = [list(executor.map(fetch_detail, summaries)) for summaries in grouped]
+    merged = [merge_group([normalize_work(summary, detail) for summary, detail in versions]) for versions in details]
+
+    # Crossref's polite pool only needs a contact URL; the e-mail address stays with ORCID.
+    crossref_agent = "richul-oh-cv/1.0 (+https://orcid.org/" + orcid_id + ")"
+    normalized: list[dict[str, Any]] = []
+    skipped: list[dict[str, Any]] = []
+    for work in merged:
+        doi = (work["external_ids"].get("doi") or {}).get("value")
+        if not work["contributors"] and doi:
+            work["contributors"] = crossref_authors(doi, crossref_agent)
+            if work["contributors"]:
+                work["contributors_source"] = "crossref"
+        has_identifier = any(work["external_ids"].get(key) for key in ("doi", "pmid", "pmc"))
+        if not work["contributors"] and not has_identifier:
+            # Typically a meeting abstract pushed by an indexing service: no DOI and no
+            # author list, so it can be neither linked nor classified. Keep it out of the list.
+            skipped.append({key: work.get(key) for key in ("put_code", "title", "journal", "date", "sources")})
+            print(f"Skipped (no DOI/PMID and no authors): {work['title'][:90]}")
+            continue
+        normalized.append(work)
 
     def sort_key(work: dict[str, Any]) -> tuple[str, str, str, str]:
         date = work["date"]
@@ -226,6 +284,7 @@ def main() -> int:
         "last_synced_utc": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "record_last_modified_utc": timestamp_from_millis(record.get("history", {}).get("last-modified-date")),
         "works": normalized,
+        "skipped_works": skipped,
         "affiliations": {
             "employment": normalize_affiliations(record, "employments", "employment-summary"),
             "education": normalize_affiliations(record, "educations", "education-summary"),

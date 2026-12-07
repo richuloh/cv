@@ -7,7 +7,7 @@
     "family": "Oh",
     "credit": ""
   },
-  "last_synced_utc": "2026-12-07T01:19:37Z",
+  "last_synced_utc": "2026-12-07T01:24:23Z",
   "record_last_modified_utc": "2026-12-06T21:54:54.330000Z",
   "works": [
     {
@@ -88,7 +88,13 @@
         }
       },
       "url": "https://doi.org/10.1007/s00417-026-07613-6",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        235770351
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 235770355,
@@ -158,7 +164,90 @@
         }
       },
       "url": "https://doi.org/10.1186/s12951-026-05283-4",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        235770355
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
+    },
+    {
+      "put_code": 235770360,
+      "title": "Effect of Adjunctive Topical Cyclosporine A on Ocular Surface Recovery after Pars Plana Vitrectomy: A Prospective Randomized Trial",
+      "journal": "Ophthalmology and Therapy",
+      "type": "journal-article",
+      "date": {
+        "year": "2026",
+        "month": "11",
+        "day": "17"
+      },
+      "contributors": [
+        {
+          "name": "Chan Woong Joo",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Cheon Kuk Ryu",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Richul Oh",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Hyun-Min Na",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Seung Woo Choi",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Chang Ki Yoon",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kyu Hyung Park",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Eun Kyoung Lee",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1007/s40123-026-01533-8",
+          "url": "https://doi.org/10.1007/s40123-026-01533-8"
+        },
+        "wosuid": {
+          "value": "WOS:001934832400001",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001934832400001"
+        },
+        "issn": {
+          "value": "2193-6528",
+          "url": "https://portal.issn.org/resource/ISSN/2193-6528"
+        }
+      },
+      "url": "https://doi.org/10.1007/s40123-026-01533-8",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770565,
+        235770360
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 235770365,
@@ -238,7 +327,336 @@
         }
       },
       "url": "https://doi.org/10.1186/s12886-026-05409-0",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        235770365
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
+    },
+    {
+      "put_code": 227259417,
+      "title": "Deep learning–derived retinal age gap and its associations with lifestyle, systemic, and ocular health in a health screening cohort",
+      "journal": "GeroScience",
+      "type": "journal-article",
+      "date": {
+        "year": "2026",
+        "month": "11",
+        "day": "25"
+      },
+      "contributors": [
+        {
+          "name": "Richul Oh",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Myeongkyun Kang",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Areum Jeong",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Seung Woo Choi",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Eun Kyoung Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Chang Ki Yoon",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kihwang Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Un Chul Park",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Min Sagong",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Sang Hyun Park",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kyu Hyung Park",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1007/s00417-026-07613-6",
+          "url": "https://doi.org/10.1007/s00417-026-07613-6"
+        },
+        "wosuid": {
+          "value": "WOS:001877656500001",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001877656500001"
+        },
+        "issn": {
+          "value": "1435-702X",
+          "url": "https://portal.issn.org/resource/ISSN/1435-702X"
+        }
+      },
+      "url": "https://doi.org/10.1007/s11357-026-02538-8",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770566,
+        227259417
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 235770355,
+      "title": "Injectable nanocatalytic implants with minimally invasive scleral fixation for retinal protection against redox imbalance-mediated injury",
+      "journal": "Journal of Nanobiotechnology",
+      "type": "journal-article",
+      "date": {
+        "year": "2026",
+        "month": "11",
+        "day": "21"
+      },
+      "contributors": [
+        {
+          "name": "Suji Choi",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Mi Ran Choi",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Richul Oh",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Hyunmin Na",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kunho Bae",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1371/journal.pdig.0001700",
+          "url": "https://doi.org/10.1371/journal.pdig.0001700"
+        },
+        "wosuid": {
+          "value": "WOS:001876426400006",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001876426400006"
+        },
+        "issn": {
+          "value": "2767-3170",
+          "url": "https://portal.issn.org/resource/ISSN/2767-3170"
+        }
+      },
+      "url": "https://doi.org/10.1371/journal.pdig.0001700",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770568,
+        227258666
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 227258678,
+      "title": "Automated Deep Learning Framework for Retinal Landmark Detection and Quantitative Retinal Zoning in Ultra-Widefield Fundus Photography",
+      "journal": "Journal of Imaging Informatics in Medicine",
+      "type": "journal-article",
+      "date": {
+        "year": "2026",
+        "month": "09",
+        "day": "15"
+      },
+      "contributors": [
+        {
+          "name": "Richul Oh",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Jeong Min Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Won Jung Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Seung Woo Choi",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Eun Kyoung Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Un Chul Park",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kyu Hyung Park",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Seung Woo Choi",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1186/s12951-026-05283-4",
+          "url": "https://doi.org/10.1186/s12951-026-05283-4"
+        },
+        "wosuid": {
+          "value": "WOS:001876075300001",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001876075300001"
+        },
+        "issn": {
+          "value": "1477-3155",
+          "url": "https://portal.issn.org/resource/ISSN/1477-3155"
+        }
+      },
+      "url": "https://doi.org/10.1007/s10278-026-02259-6",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770567,
+        227258678
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 235770365,
+      "title": "Two-dimensional inner- and outer-retinal OCT phenotyping in X-linked retinoschisis: cross-sectional associations with visual acuity",
+      "journal": "BMC Ophthalmology",
+      "type": "journal-article",
+      "date": {
+        "year": "2026",
+        "month": "10",
+        "day": "13"
+      },
+      "contributors": [
+        {
+          "name": "Seok Jae Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Richul Oh",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Hyun Chul Jeong",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Seung Woo Choi",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Eun Kyoung Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Dong Hyun Jo",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Chang Ki Yoon",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Un Chul Park",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kihwang Lee",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Jeong Hun Kim",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kyu Hyung Park",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1186/s12886-026-05409-0",
+          "url": "https://doi.org/10.1186/s12886-026-05409-0"
+        },
+        "wosuid": {
+          "value": "WOS:001811109800001",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001811109800001"
+        },
+        "issn": {
+          "value": "1471-2415",
+          "url": "https://portal.issn.org/resource/ISSN/1471-2415"
+        }
+      },
+      "url": "https://doi.org/10.1080/09286586.2026.2659618",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770570,
+        225972543
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 228120076,
@@ -303,7 +721,13 @@
         }
       },
       "url": "https://doi.org/10.3341/kjo.2026.0096",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        228120076
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 225212599,
@@ -341,10 +765,22 @@
         "doi": {
           "value": "10.3390/diagnostics16172707",
           "url": "https://doi.org/10.3390/diagnostics16172707"
+        },
+        "wosuid": {
+          "value": "WOS:001874432400001",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001874432400001"
         }
       },
       "url": "https://doi.org/10.3390/diagnostics16172707",
-      "source": "Multidisciplinary Digital Publishing Institute"
+      "source": "Multidisciplinary Digital Publishing Institute",
+      "put_codes": [
+        225212599,
+        235770569
+      ],
+      "sources": [
+        "Multidisciplinary Digital Publishing Institute",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 235770570,
@@ -529,7 +965,140 @@
         }
       },
       "url": "https://doi.org/10.3928/1081597x-20250826-01",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976616
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
+    },
+    {
+      "put_code": 209976581,
+      "title": "Deep learning-based automatic image quality assessment in ultra-widefield fundus photographs.",
+      "journal": "BMJ open",
+      "type": "journal-article",
+      "date": {
+        "year": "2025",
+        "month": "05",
+        "day": "21"
+      },
+      "contributors": [
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Park UC",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Park KH",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Park SJ",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Yoon CK",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1136/bmjopen-2025-100058",
+          "url": "https://doi.org/10.1136/bmjopen-2025-100058"
+        },
+        "wosuid": {
+          "value": "WOS:001507048700001",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001507048700001"
+        },
+        "pmid": {
+          "value": "40398939",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40398939"
+        },
+        "pmc": {
+          "value": "PMC12096960",
+          "url": "https://europepmc.org/article/pmc/PMC12096960"
+        }
+      },
+      "url": "https://doi.org/10.1136/bmjopen-2025-100058",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770572,
+        209976581
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 209976601,
+      "title": "Predictive modeling of rapid glaucoma progression based on systemic data from electronic medical records.",
+      "journal": "Scientific reports",
+      "type": "journal-article",
+      "date": {
+        "year": "2025",
+        "month": "04",
+        "day": "16"
+      },
+      "contributors": [
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim H",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim TW",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee EJ",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1038/s41598-025-97344-1",
+          "url": "https://doi.org/10.1038/s41598-025-97344-1"
+        },
+        "wosuid": {
+          "value": "WOS:001470280000004",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001470280000004"
+        },
+        "pmid": {
+          "value": "40240525",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40240525"
+        },
+        "pmc": {
+          "value": "PMC12003650",
+          "url": "https://europepmc.org/article/pmc/PMC12003650"
+        }
+      },
+      "url": "https://doi.org/10.1038/s41598-025-97344-1",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770573,
+        209976601
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 209976585,
@@ -588,7 +1157,13 @@
         }
       },
       "url": "https://doi.org/10.1007/s00417-025-06775-z",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976585
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 235770573,
@@ -690,7 +1265,13 @@
         }
       },
       "url": "https://doi.org/10.1186/s12886-024-03801-2",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976574
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 209976571,
@@ -759,7 +1340,13 @@
         }
       },
       "url": "https://doi.org/10.1167/tvst.13.9.14",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976571
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 209976509,
@@ -849,7 +1436,13 @@
         }
       },
       "url": "https://doi.org/10.1089/thy.2023.0621",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976509
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 235770575,
@@ -865,15 +1458,31 @@
       "external_ids": {
         "doi": {
           "value": "10.1038/s41598-024-55070-0",
-          "url": "https://doi.org/10.1038/S41598-024-55070-0"
+          "url": "https://doi.org/10.1038/s41598-024-55070-0"
         },
         "wosuid": {
           "value": "WOS:001177429500091",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001177429500091"
+        },
+        "pmid": {
+          "value": "38409198",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38409198"
+        },
+        "pmc": {
+          "value": "PMC10897439",
+          "url": "https://europepmc.org/article/pmc/PMC10897439"
         }
       },
-      "url": "https://doi.org/10.1038/S41598-024-55070-0",
-      "source": "Web of Science"
+      "url": "https://doi.org/10.1038/s41598-024-55070-0",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770575,
+        209976526
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 235770574,
@@ -909,15 +1518,31 @@
       "external_ids": {
         "doi": {
           "value": "10.1038/s41433-023-02819-y",
-          "url": "https://doi.org/10.1038/S41433-023-02819-Y"
+          "url": "https://doi.org/10.1038/s41433-023-02819-y"
         },
         "wosuid": {
           "value": "WOS:001107580500001",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001107580500001"
+        },
+        "pmid": {
+          "value": "37985727",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37985727"
+        },
+        "pmc": {
+          "value": "PMC10966000",
+          "url": "https://europepmc.org/article/pmc/PMC10966000"
         }
       },
-      "url": "https://doi.org/10.1038/S41433-023-02819-Y",
-      "source": "Web of Science"
+      "url": "https://doi.org/10.1038/s41433-023-02819-y",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770576,
+        209976604
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 209976536,
@@ -957,7 +1582,13 @@
         }
       },
       "url": "https://doi.org/10.1007/s00417-023-06309-5",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976536
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 209976498,
@@ -997,7 +1628,13 @@
         }
       },
       "url": "https://doi.org/10.1016/j.ajo.2023.10.020",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976498
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 209976506,
@@ -1042,7 +1679,13 @@
         }
       },
       "url": "https://doi.org/10.1097/j.jcrs.0000000000001135",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976506
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 209976447,
@@ -1101,7 +1744,13 @@
         }
       },
       "url": "https://doi.org/10.3341/kjo.2022.0059",
-      "source": "Richul Oh"
+      "source": "Richul Oh",
+      "put_codes": [
+        209976447
+      ],
+      "sources": [
+        "Richul Oh"
+      ]
     },
     {
       "put_code": 235770578,
@@ -1116,16 +1765,90 @@
       "contributors": [],
       "external_ids": {
         "doi": {
+          "value": "10.1097/iae.0000000000003550",
+          "url": "https://doi.org/10.1097/iae.0000000000003550"
+        },
+        "wosuid": {
+          "value": "WOS:000855855500016",
+          "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000855855500016"
+        },
+        "pmid": {
+          "value": "36129265",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36129265"
+        }
+      },
+      "url": "https://doi.org/10.1097/iae.0000000000003550",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770577,
+        209976481
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 209976534,
+      "title": "Hemisphere opposite to central retinal vascular trunk deviation is earlier affected by glaucomatous damage in primary angle-closure glaucoma.",
+      "journal": "Acta ophthalmologica",
+      "type": "journal-article",
+      "date": {
+        "year": "2022",
+        "month": "09",
+        "day": "22"
+      },
+      "contributors": [
+        {
+          "name": "Oh R",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Lee KM",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim M",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Oh S",
+          "role": "author",
+          "sequence": ""
+        },
+        {
+          "name": "Kim SH",
+          "role": "author",
+          "sequence": ""
+        }
+      ],
+      "external_ids": {
+        "doi": {
           "value": "10.1111/aos.15258",
-          "url": "https://doi.org/10.1111/AOS.15258"
+          "url": "https://doi.org/10.1111/aos.15258"
         },
         "wosuid": {
           "value": "WOS:000858112300001",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000858112300001"
+        },
+        "pmid": {
+          "value": "36134905",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36134905"
         }
       },
-      "url": "https://doi.org/10.1111/AOS.15258",
-      "source": "Web of Science"
+      "url": "https://doi.org/10.1111/aos.15258",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770578,
+        209976534
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 235770579,
@@ -1205,15 +1928,31 @@
       "external_ids": {
         "doi": {
           "value": "10.1186/s12886-021-01826-5",
-          "url": "https://doi.org/10.1186/S12886-021-01826-5"
+          "url": "https://doi.org/10.1186/s12886-021-01826-5"
         },
         "wosuid": {
           "value": "WOS:000613682500002",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000613682500002"
+        },
+        "pmid": {
+          "value": "33504333",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33504333"
+        },
+        "pmc": {
+          "value": "PMC7839224",
+          "url": "https://europepmc.org/article/pmc/PMC7839224"
         }
       },
-      "url": "https://doi.org/10.1186/S12886-021-01826-5",
-      "source": "Web of Science"
+      "url": "https://doi.org/10.1186/s12886-021-01826-5",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770581,
+        209976431
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 235770582,
@@ -1229,15 +1968,31 @@
       "external_ids": {
         "doi": {
           "value": "10.1038/s41598-020-70254-0",
-          "url": "https://doi.org/10.1038/S41598-020-70254-0"
+          "url": "https://doi.org/10.1038/s41598-020-70254-0"
         },
         "wosuid": {
           "value": "WOS:000561428200008",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000561428200008"
+        },
+        "pmid": {
+          "value": "32770021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32770021"
+        },
+        "pmc": {
+          "value": "PMC7414911",
+          "url": "https://europepmc.org/article/pmc/PMC7414911"
         }
       },
-      "url": "https://doi.org/10.1038/S41598-020-70254-0",
-      "source": "Web of Science"
+      "url": "https://doi.org/10.1038/s41598-020-70254-0",
+      "source": "Richul Oh",
+      "put_codes": [
+        235770582,
+        209976478
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
     },
     {
       "put_code": 235770583,
@@ -1258,10 +2013,80 @@
         "wosuid": {
           "value": "WOS:000516604800002",
           "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000516604800002"
+        },
+        "pmid": {
+          "value": "32089870",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32089870"
+        },
+        "pmc": {
+          "value": "PMC7029265",
+          "url": "https://europepmc.org/article/pmc/PMC7029265"
         }
       },
       "url": "https://doi.org/10.1155/2020/7217906",
-      "source": "Web of Science"
+      "source": "Richul Oh",
+      "put_codes": [
+        235770583,
+        209976436
+      ],
+      "sources": [
+        "Richul Oh",
+        "Web of Science"
+      ]
+    }
+  ],
+  "skipped_works": [
+    {
+      "put_code": 235770571,
+      "title": "MM-Fundus-CLIP:Development of a Multi-Modality Fundus Foundation Model Leveraging Larg Language Model and Contrastive Language-ImagePretraining",
+      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
+      "date": {
+        "year": "2026",
+        "month": "",
+        "day": ""
+      },
+      "sources": [
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 235770574,
+      "title": "Prediction of axial length from macular optical coherence tomography using deep learning model",
+      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
+      "date": {
+        "year": "2024",
+        "month": "",
+        "day": ""
+      },
+      "sources": [
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 235770580,
+      "title": "Detection and Localization of Retinal Breaks in Ultra-Widefield Fundus Photography using a YOLO v3 Architecture-Based Deep Learning Model",
+      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
+      "date": {
+        "year": "2022",
+        "month": "",
+        "day": ""
+      },
+      "sources": [
+        "Web of Science"
+      ]
+    },
+    {
+      "put_code": 235770579,
+      "title": "Predictive Modeling of Long-Term Glaucoma Progression Based on Systemic Data in the Electronic Medical Record",
+      "journal": "INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE",
+      "date": {
+        "year": "2022",
+        "month": "",
+        "day": ""
+      },
+      "sources": [
+        "Web of Science"
+      ]
     }
   ],
   "affiliations": {
