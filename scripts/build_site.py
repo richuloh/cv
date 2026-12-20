@@ -234,6 +234,71 @@ def publication_section(
     </div>"""
 
 
+def publication_charts(
+    works: list[dict[str, Any]], overrides: dict[str, Any], metrics: dict[str, Any], labels: dict[str, str], is_ko: bool
+) -> str:
+    """Container and data for the interactive charts; assets/site.js draws them (hidden without JS and in print)."""
+    rows = []
+    for work in works:
+        year = str((work.get("date") or {}).get("year") or "")
+        if not year.isdigit():
+            continue
+        lead = is_lead_work(work, overrides)
+        jif = work_jif(work, metrics)
+        journal = (metrics.get(journal_key(work.get("journal"))) or {}).get("name") or work.get("journal") or ""
+        rows.append(
+            {
+                "title": str(work.get("title") or "").rstrip("."),
+                "journal": journal,
+                "year": int(year),
+                "lead": lead,
+                "label": str(work_override(work, overrides).get("label") or "") if lead else "",
+                "jif": float(jif[0]) if jif else None,
+                "jifText": jif[0] if jif else "",
+                "jifYear": int(jif[1]) if jif else None,
+                "url": work.get("url") or "",
+                "authors": ", ".join(str(c.get("name") or "") for c in work.get("contributors") or []),
+            }
+        )
+    if not rows:
+        return ""
+    text = (
+        {
+            "years": "연도별 논문 수",
+            "jif": "Impact Factor 분포",
+            "jif_sub": "점 하나가 논문 한 편 · 구간 폭 1",
+            "hint": "막대나 점에 마우스를 올리면 요약이 보이고, 클릭하면 해당 논문 정보가 아래에 나타납니다.",
+        }
+        if is_ko
+        else {
+            "years": "Publications per year",
+            "jif": "Impact Factor distribution",
+            "jif_sub": "One dot per paper · bin width 1",
+            "hint": "Hover a bar or dot for a summary; click it to list the papers below.",
+        }
+    )
+    data = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<div class="pub-charts" data-pub-charts hidden>
+      <div class="pub-charts-legend" aria-hidden="true">
+        <span><i class="pub-swatch pub-swatch-lead"></i>{e(labels['publications_lead'])}</span>
+        <span><i class="pub-swatch pub-swatch-co"></i>{e(labels['publications_co'])}</span>
+      </div>
+      <div class="pub-charts-grid">
+        <figure class="pub-chart">
+          <figcaption><strong>{e(text['years'])}</strong></figcaption>
+          <div class="pub-chart-plot" data-chart="years"></div>
+        </figure>
+        <figure class="pub-chart">
+          <figcaption><strong>{e(text['jif'])}</strong><span>{e(text['jif_sub'])}</span><span data-jif-summary></span></figcaption>
+          <div class="pub-chart-plot" data-chart="jif"></div>
+        </figure>
+      </div>
+      <p class="pub-charts-hint">{e(text['hint'])}</p>
+      <div class="pub-chart-detail" data-chart-detail hidden aria-live="polite"></div>
+      <script type="application/json" id="pub-data">{data}</script>
+    </div>"""
+
+
 def project_list(items: list[dict[str, str]]) -> str:
     rows = []
     for item in items:
@@ -358,6 +423,7 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
     page_title = f'{cv["name"]} — {cv["role"]}'
     publications_total = e(labels["publications_total"].replace("{count}", str(len(works))))
     publications_markup = publication_section(works, overrides, labels, metrics, is_ko)
+    charts_markup = publication_charts(works, overrides, metrics, labels, is_ko)
 
     base_url = str(profile.get("site", {}).get("base_url") or "").rstrip("/")
     canonical_path = "/" if is_ko else "/en/"
@@ -468,6 +534,7 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
         <p>{publications_total} · {e(labels['publications_note'])}</p>
       </div>
       <div class="publication-head"><span class="sync-note">{e(labels['last_synced'])}: {e(sync_date)}</span></div>
+      {charts_markup}
       {publications_markup}
     </section>
 

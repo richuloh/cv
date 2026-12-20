@@ -60,6 +60,7 @@ GitHub Pages 자체는 정적 호스팅이지만, GitHub Actions가 매주 ORCID
 python scripts/lookup_jif.py --verbose
 ```
 
+- 논문 섹션 위의 두 그래프(연도별 논문 수, IF 분포)는 같은 데이터로 `assets/site.js`가 그립니다. 마우스를 올리면 요약이, 클릭하면 해당 논문 목록이 나옵니다. 인쇄·PDF에는 나오지 않습니다.
 - 수동 표시(`publication_overrides.json`)의 키는 ORCID put-code 또는 `doi:<DOI>` 형식을 모두 쓸 수 있습니다.
 
 ## 로컬에서 다시 만들기

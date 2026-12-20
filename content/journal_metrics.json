@@ -19,7 +19,13 @@
       "issn": [
         "0002-9394"
       ],
-      "jif": {},
+      "jif": {
+        "2022": {
+          "quartile": "",
+          "source": "JCR2023_IF2022.pdf",
+          "value": "4.2"
+        }
+      },
       "name": "American Journal of Ophthalmology"
     },
     "bmcophthalmology": {
@@ -27,6 +33,11 @@
         "1471-2415"
       ],
       "jif": {
+        "2020": {
+          "quartile": "",
+          "source": "JCR2021_IF2020.pdf",
+          "value": "2.209"
+        },
         "2023": {
           "quartile": "Q3",
           "source": "JCR2024_IF2023.xlsx",
@@ -85,7 +96,13 @@
         "0950-222X",
         "1476-5454"
       ],
-      "jif": {},
+      "jif": {
+        "2022": {
+          "quartile": "",
+          "source": "manual: nature.com/eye/about (2022 JCR, Clarivate 2023); not in the local list",
+          "value": "3.9"
+        }
+      },
       "name": "Eye"
     },
     "geroscience": {
@@ -107,6 +124,11 @@
         "1435-702X"
       ],
       "jif": {
+        "2022": {
+          "quartile": "",
+          "source": "JCR2023_IF2022.pdf",
+          "value": "2.7"
+        },
         "2024": {
           "quartile": "Q2",
           "source": "JCR2025_IF2024.pdf",
@@ -125,7 +147,13 @@
         "0886-3350",
         "1873-4502"
       ],
-      "jif": {},
+      "jif": {
+        "2022": {
+          "quartile": "",
+          "source": "JCR2023_IF2022.pdf",
+          "value": "2.8"
+        }
+      },
       "name": "Journal of Cataract & Refractive Surgery"
     },
     "journalofimaginginformaticsinmedicine": {

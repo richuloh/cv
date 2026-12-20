@@ -37,6 +37,21 @@ JCR_NAME_ALIASES = {"retinathejournalofretinalandvitreousdiseases": "retina"}
 ISSN = re.compile(r"^\d{4}-\d{3}[\dXx]$")
 DECIMAL = re.compile(r"^\d{1,3}\.\d{1,3}$")
 QUARTILE = re.compile(r"^Q[1-4]$")
+THOUSANDS = re.compile(r"^\d{1,3}(,\d{3})+$")  # a "total cites" column
+
+
+def clean_tokens(tokens: list[str]) -> list[str]:
+    """Undo quirks of individual lists: an ISSN glued to a clipped title, comma decimals ("4,2")."""
+    cleaned: list[str] = []
+    for token in tokens:
+        glued = re.fullmatch(r"(.*[A-Za-z])(\d{4}-\d{3}[\dXx])", token)
+        if glued:
+            cleaned += [glued.group(1), glued.group(2)]
+        elif re.fullmatch(r"\d{1,3},\d", token):
+            cleaned.append(token.replace(",", "."))
+        else:
+            cleaned.append(token)
+    return cleaned
 
 
 def crossref_journal(doi: str) -> tuple[str, list[str]]:
@@ -75,8 +90,12 @@ def xlsx_lines(path: Path):
 
 
 def match_pdf(tokens: list[str], key: str, issns: set[str], previous: list[str]) -> dict[str, str] | None:
+    tokens = clean_tokens(tokens)
     words = tokens[1:] if tokens and tokens[0].isdigit() and len(tokens) > 2 else tokens  # leading rank column
-    cut = next((i for i, t in enumerate(words) if ISSN.match(t) or DECIMAL.match(t) or QUARTILE.match(t) or t == "N/A"), len(words))
+    cut = next(
+        (i for i, t in enumerate(words) if ISSN.match(t) or DECIMAL.match(t) or QUARTILE.match(t) or THOUSANDS.match(t) or t == "N/A"),
+        len(words),
+    )
     name_key = journal_key(" ".join(words[:cut]))
     name_key = JCR_NAME_ALIASES.get(name_key, name_key)
     line_issns = {t.upper() for t in words if ISSN.match(t)}
