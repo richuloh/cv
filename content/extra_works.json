@@ -1,0 +1,66 @@
+{
+  "_note": "Works not (yet) on the ORCID record. An entry is ignored automatically once ORCID lists the same DOI.",
+  "works": [
+    {
+      "put_code": null,
+      "title": "Benchmarking multimodal large language models for automated clinical reporting in ultra-widefield fundus photography: a comparative evaluation study",
+      "journal": "BMJ Open Ophthalmology",
+      "type": "journal-article",
+      "date": {
+        "year": "2026",
+        "month": "12",
+        "day": "14"
+      },
+      "contributors": [
+        {
+          "name": "Eunjin Hong",
+          "role": "author",
+          "sequence": "first"
+        },
+        {
+          "name": "Hye Ji Kwon",
+          "role": "author",
+          "sequence": "additional"
+        },
+        {
+          "name": "Seung Woo Choi",
+          "role": "author",
+          "sequence": "additional"
+        },
+        {
+          "name": "Eun Kyoung Lee",
+          "role": "author",
+          "sequence": "additional"
+        },
+        {
+          "name": "Chang Ki Yoon",
+          "role": "author",
+          "sequence": "additional"
+        },
+        {
+          "name": "Kyu Hyung Park",
+          "role": "author",
+          "sequence": "additional"
+        },
+        {
+          "name": "Juae Kim",
+          "role": "author",
+          "sequence": "additional"
+        },
+        {
+          "name": "Richul Oh",
+          "role": "author",
+          "sequence": "additional"
+        }
+      ],
+      "external_ids": {
+        "doi": {
+          "value": "10.1136/bmjophth-2026-003078",
+          "url": "https://doi.org/10.1136/bmjophth-2026-003078"
+        }
+      },
+      "url": "https://doi.org/10.1136/bmjophth-2026-003078",
+      "source": "manual"
+    }
+  ]
+}

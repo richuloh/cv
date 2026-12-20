@@ -462,6 +462,9 @@ button:focus-visible {
   font-weight: 700;
 }
 
+.badge-if { color: var(--muted); cursor: default; }
+.lead-legend + .lead-legend { margin-top: -12px; }
+
 .award-list {
   columns: 2;
   column-gap: 32px;
@@ -719,6 +722,7 @@ html[lang="en"] .disclosure-trigger[aria-expanded="true"]::after { content: "Clo
 
   /* publications: numbered citations */
   .lead-legend { margin: 0 0 1mm; font-size: 9pt; }
+  .lead-legend + .lead-legend { margin-top: -0.6mm; }
   .pub-panel[hidden] { display: block !important; }
   .pub-print-heading { display: block; margin: 2.2mm 0 1.2mm; font-size: inherit; font-weight: 700; break-after: avoid; }
   .publication-list { counter-reset: pub; }

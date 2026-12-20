@@ -41,10 +41,26 @@ GitHub Pages 자체는 정적 호스팅이지만, GitHub Actions가 매주 ORCID
 | `content/cv.ko.json` | 한글 소개, 경력, 학력, 연구과제, 수상, 발표 |
 | `content/cv.en.json` | 영문 소개, 경력, 학력, 연구과제, 수상, 발표 |
 | `content/publication_overrides.json` | 공동 1저자·공동 교신저자 수동 표시 (편집기의 **논문 표시** 탭 사용을 권장) |
+| `content/extra_works.json` | ORCID에 아직 없는 논문을 수동으로 추가. 같은 DOI가 ORCID에 올라오면 자동으로 무시됨 |
+| `content/journal_metrics.json` | 내 논문이 실린 저널의 Impact Factor. `scripts/lookup_jif.py`가 채우며 손으로 고쳐도 됨 |
 
 예를 들어 소속이 바뀌면 두 CV 파일의 `role`, `affiliation`, `experience`를 수정하고 GitHub에 올리면 됩니다. 논문 목록은 `data/orcid.json`을 직접 고치지 말고 ORCID 레코드를 업데이트하세요.
 
 전화번호는 공개 저장소와 웹사이트에 노출하지 않습니다. 원본 CV가 있는 `과거/` 폴더도 `.gitignore`에서 제외되어 있습니다.
+
+## Impact Factor 표시
+
+논문마다 **게재 연도에 발표된 JCR의 IF**(게재 연도 − 1년의 JIF)를 표시합니다. 예: 2026년 논문 → JCR 2026의 2025년 IF.
+
+- 값은 `content/journal_metrics.json`에 저널별·연도별로 들어 있습니다. 여기에 없는 저널·연도는 IF 없이 표시됩니다.
+- JCR 전체 목록은 라이선스 자료라 저장소에 올리지 않습니다(`JCR Reports/`는 `.gitignore`). 내 저널의 값만 뽑아 위 파일에 넣습니다.
+- 새 저널에 논문이 나오거나 새 JCR 파일을 `JCR Reports/impact-factors/JCR<발표연도>_IF<데이터연도>.*`로 넣은 뒤 아래를 실행하고 커밋합니다. PyMuPDF와 openpyxl이 필요합니다(이 스크립트에만 필요, 사이트 빌드와 무관).
+
+```powershell
+python scripts/lookup_jif.py --verbose
+```
+
+- 수동 표시(`publication_overrides.json`)의 키는 ORCID put-code 또는 `doi:<DOI>` 형식을 모두 쓸 수 있습니다.
 
 ## 로컬에서 다시 만들기
 

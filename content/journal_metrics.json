@@ -1,0 +1,297 @@
+{
+  "_note": "Journal Impact Factors for this CV's own journals only. Filled by scripts/lookup_jif.py from the local JCR lists; values may be corrected by hand. A paper published in year Y uses jif[Y-1].",
+  "journals": {
+    "actaophthalmologica": {
+      "issn": [
+        "1755-375X",
+        "1755-3768"
+      ],
+      "jif": {
+        "2021": {
+          "quartile": "",
+          "source": "JCR2022_IF2021.pdf",
+          "value": "3.988"
+        }
+      },
+      "name": "Acta Ophthalmologica"
+    },
+    "americanjournalofophthalmology": {
+      "issn": [
+        "0002-9394"
+      ],
+      "jif": {},
+      "name": "American Journal of Ophthalmology"
+    },
+    "bmcophthalmology": {
+      "issn": [
+        "1471-2415"
+      ],
+      "jif": {
+        "2023": {
+          "quartile": "Q3",
+          "source": "JCR2024_IF2023.xlsx",
+          "value": "1.7"
+        },
+        "2025": {
+          "quartile": "Q3",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "2.1"
+        }
+      },
+      "name": "BMC Ophthalmology"
+    },
+    "bmjopen": {
+      "issn": [
+        "2044-6055",
+        "2044-6055"
+      ],
+      "jif": {
+        "2024": {
+          "quartile": "Q2",
+          "source": "JCR2025_IF2024.pdf",
+          "value": "2.3"
+        }
+      },
+      "name": "BMJ Open"
+    },
+    "bmjopenophthalmology": {
+      "issn": [
+        "2397-3269"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q2",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "2.7"
+        }
+      },
+      "name": "BMJ Open Ophthalmology"
+    },
+    "diagnostics": {
+      "issn": [
+        "2075-4418"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q1",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "3.8"
+        }
+      },
+      "name": "Diagnostics"
+    },
+    "eye": {
+      "issn": [
+        "0950-222X",
+        "1476-5454"
+      ],
+      "jif": {},
+      "name": "Eye"
+    },
+    "geroscience": {
+      "issn": [
+        "2509-2723"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q1",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "6.0"
+        }
+      },
+      "name": "GeroScience"
+    },
+    "graefesarchiveforclinicalandexperimentalophthalmology": {
+      "issn": [
+        "0721-832X",
+        "1435-702X"
+      ],
+      "jif": {
+        "2024": {
+          "quartile": "Q2",
+          "source": "JCR2025_IF2024.pdf",
+          "value": "2.3"
+        },
+        "2025": {
+          "quartile": "Q2",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "2.8"
+        }
+      },
+      "name": "Graefe's Archive for Clinical and Experimental Ophthalmology"
+    },
+    "journalofcataractandrefractivesurgery": {
+      "issn": [
+        "0886-3350",
+        "1873-4502"
+      ],
+      "jif": {},
+      "name": "Journal of Cataract & Refractive Surgery"
+    },
+    "journalofimaginginformaticsinmedicine": {
+      "issn": [
+        "2948-2933"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q2",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "3.1"
+        }
+      },
+      "name": "Journal of Imaging Informatics in Medicine"
+    },
+    "journalofnanobiotechnology": {
+      "issn": [
+        "1477-3155"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q1",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "15.0"
+        }
+      },
+      "name": "Journal of Nanobiotechnology"
+    },
+    "journalofophthalmology": {
+      "issn": [
+        "2090-004X",
+        "2090-0058"
+      ],
+      "jif": {
+        "2019": {
+          "quartile": "",
+          "source": "JCR2020_IF2019.pdf",
+          "value": "1.447"
+        }
+      },
+      "name": "Journal of Ophthalmology"
+    },
+    "journalofrefractivesurgery": {
+      "issn": [
+        "1081-597X"
+      ],
+      "jif": {
+        "2024": {
+          "quartile": "Q1",
+          "source": "JCR2025_IF2024.pdf",
+          "value": "3.0"
+        }
+      },
+      "name": "Journal of Refractive Surgery"
+    },
+    "koreanjournalofophthalmology": {
+      "issn": [
+        "1011-8942",
+        "2092-9382"
+      ],
+      "jif": {},
+      "name": "Korean Journal of Ophthalmology"
+    },
+    "ophthalmicepidemiology": {
+      "issn": [
+        "0928-6586",
+        "1744-5086"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q3",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "1.6"
+        }
+      },
+      "name": "Ophthalmic Epidemiology"
+    },
+    "ophthalmologyandtherapy": {
+      "issn": [
+        "2193-8245",
+        "2193-6528"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q1",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "4.2"
+        }
+      },
+      "name": "Ophthalmology and Therapy"
+    },
+    "plosdigitalhealth": {
+      "issn": [
+        "2767-3170"
+      ],
+      "jif": {
+        "2025": {
+          "quartile": "Q1",
+          "source": "JCR2026_IF2025.pdf",
+          "value": "7.7"
+        }
+      },
+      "name": "PLOS Digital Health"
+    },
+    "retina": {
+      "issn": [
+        "0275-004X"
+      ],
+      "jif": {
+        "2021": {
+          "quartile": "",
+          "source": "JCR2022_IF2021.pdf",
+          "value": "3.975"
+        }
+      },
+      "name": "Retina"
+    },
+    "scientificreports": {
+      "issn": [
+        "2045-2322"
+      ],
+      "jif": {
+        "2019": {
+          "quartile": "",
+          "source": "JCR2020_IF2019.pdf",
+          "value": "3.998"
+        },
+        "2023": {
+          "quartile": "Q1",
+          "source": "JCR2024_IF2023.xlsx",
+          "value": "3.8"
+        },
+        "2024": {
+          "quartile": "Q1",
+          "source": "JCR2025_IF2024.pdf",
+          "value": "3.9"
+        }
+      },
+      "name": "Scientific Reports"
+    },
+    "thyroid": {
+      "issn": [
+        "1050-7256",
+        "1557-9077"
+      ],
+      "jif": {
+        "2023": {
+          "quartile": "Q1",
+          "source": "JCR2024_IF2023.xlsx",
+          "value": "5.8"
+        }
+      },
+      "name": "Thyroid"
+    },
+    "translationalvisionscienceandtechnology": {
+      "issn": [
+        "2164-2591"
+      ],
+      "jif": {
+        "2023": {
+          "quartile": "Q2",
+          "source": "JCR2024_IF2023.xlsx",
+          "value": "2.6"
+        }
+      },
+      "name": "Translational Vision Science & Technology"
+    }
+  }
+}

@@ -22,5 +22,9 @@
   "235770365": {
     "lead": true,
     "label": "Co-first"
+  },
+  "doi:10.1136/bmjophth-2026-003078": {
+    "lead": true,
+    "label": "Co-corresponding"
   }
 }

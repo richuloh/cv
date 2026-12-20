@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import shutil
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -31,6 +32,40 @@ TARGET_NAME_VARIANTS = {"richul oh", "oh richul", "r oh", "oh r"}
 def load_json(path: Path) -> dict[str, Any]:
     with path.open(encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def journal_key(name: Any) -> str:
+    """Stable key for a journal title, tolerant of PubMed-style decorations.
+
+    "Eye (London, England)", "Thyroid : official journal of ..." and
+    "Graefe's archive ... = Albrecht von Graefes Archiv ..." map to the same key
+    as the plain titles "Eye", "Thyroid" and "Graefe's Archive ...".
+    """
+    text = re.sub(r"\([^)]*\)", " ", str(name or ""))
+    text = re.split(r"\s[=:]\s", text)[0]
+    return re.sub(r"[^a-z0-9]", "", text.lower().replace("&", " and "))
+
+
+def all_works() -> list[dict[str, Any]]:
+    """ORCID works plus manually listed ones (content/extra_works.json), newest first.
+
+    A manual entry is dropped once ORCID lists the same DOI, so nothing is shown twice.
+    """
+    works = list(load_json(DATA / "orcid.json").get("works") or [])
+    extra_path = CONTENT / "extra_works.json"
+    extras = load_json(extra_path).get("works", []) if extra_path.exists() else []
+    known = {((w.get("external_ids") or {}).get("doi") or {}).get("value", "").lower() for w in works}
+    for extra in extras:
+        doi = ((extra.get("external_ids") or {}).get("doi") or {}).get("value", "").lower()
+        if doi and doi in known:
+            continue
+        works.append(extra)
+
+    def sort_key(work: dict[str, Any]) -> tuple[str, str, str, str]:
+        date = work.get("date") or {}
+        return (date.get("year", ""), date.get("month", ""), date.get("day", ""), str(work.get("title") or ""))
+
+    return sorted(works, key=sort_key, reverse=True)
 
 
 def e(value: Any) -> str:
@@ -83,8 +118,10 @@ def author_markup(work: dict[str, Any], is_lead: bool, star_label: str = "") -> 
 
 def work_override(work: dict[str, Any], overrides: dict[str, Any]) -> dict[str, Any]:
     """Manual flags for a work, matched on any ORCID put-code of its group (one per source)."""
-    for put_code in [work.get("put_code"), *(work.get("put_codes") or [])]:
-        override = overrides.get(str(put_code or ""))
+    doi = ((work.get("external_ids") or {}).get("doi") or {}).get("value")
+    keys = [work.get("put_code"), *(work.get("put_codes") or []), f"doi:{doi.lower()}" if doi else None]
+    for key in keys:
+        override = overrides.get(str(key or ""))
         if override:
             return override
     return {}
@@ -100,7 +137,18 @@ def is_lead_work(work: dict[str, Any], overrides: dict[str, Any]) -> bool:
     return normalize_name(contributors[0].get("name")) in TARGET_NAME_VARIANTS
 
 
-def render_publication_item(work: dict[str, Any], is_lead: bool, star_label: str = "") -> str:
+def work_jif(work: dict[str, Any], metrics: dict[str, Any]) -> tuple[str, str] | None:
+    """(JIF value, JIF year) for a work: the JCR edition current in its publication year, i.e. year - 1."""
+    year = str((work.get("date") or {}).get("year") or "")
+    if not year.isdigit():
+        return None
+    jif_year = str(int(year) - 1)
+    entry = ((metrics.get(journal_key(work.get("journal"))) or {}).get("jif") or {}).get(jif_year) or {}
+    value = str(entry.get("value") or "")
+    return (value, jif_year) if value else None
+
+
+def render_publication_item(work: dict[str, Any], is_lead: bool, star_label: str = "", jif: tuple[str, str] | None = None) -> str:
     title = e(work.get("title"))
     url = e(work.get("url"))
     title_markup = f'<a href="{url}" target="_blank" rel="noopener">{title}</a>' if url else title
@@ -133,6 +181,10 @@ def render_publication_item(work: dict[str, Any], is_lead: bool, star_label: str
         citation_parts.append(f'<a href="{doi_url}">doi:{e(doi["value"])}</a>')
     elif pmid.get("value"):
         citation_parts.append(f'<a href="{pmid_url}">PMID: {e(pmid["value"])}</a>')
+    if jif:
+        jif_title = f"{jif[1]} Journal Impact Factor (JCR {int(jif[1]) + 1})"
+        meta.append(f'<span class="badge badge-if" title="{e(jif_title)}">IF {e(jif[0])}</span>')
+        citation_parts.append(f"[IF {e(jif[0])}]")
     citation = " ".join(citation_parts)
     return f"""<li class="publication-item">
       <p class="publication-citation" aria-hidden="true">{citation}</p>
@@ -145,15 +197,24 @@ def render_publication_item(work: dict[str, Any], is_lead: bool, star_label: str
     </li>"""
 
 
-def publication_section(works: list[dict[str, Any]], overrides: dict[str, Any], labels: dict[str, str]) -> str:
+def publication_section(
+    works: list[dict[str, Any]], overrides: dict[str, Any], labels: dict[str, str], metrics: dict[str, Any], is_ko: bool
+) -> str:
     lead_items = []
     co_items = []
     for work in works:
         lead = is_lead_work(work, overrides)
         star_label = str(work_override(work, overrides).get("label") or "") if lead else ""
-        markup = render_publication_item(work, lead, star_label)
+        markup = render_publication_item(work, lead, star_label, work_jif(work, metrics))
         (lead_items if lead else co_items).append(markup)
 
+    if_text = (
+        "IF: 게재 연도에 발표된 JCR의 Journal Impact Factor (예: 2026년 게재 논문은 JCR 2026의 2025년 IF)"
+        if is_ko
+        else "IF: Journal Impact Factor from the JCR edition released in the year of publication "
+        "(e.g. a paper published in 2026 shows the 2025 JIF from JCR 2026)"
+    )
+    if_note = f'<p class="lead-legend">{e(if_text)}</p>' if any(work_jif(work, metrics) for work in works) else ""
     lead_html = "".join(lead_items) or f'<li class="empty-state">—</li>'
     co_html = "".join(co_items) or f'<li class="empty-state">—</li>'
 
@@ -162,6 +223,7 @@ def publication_section(works: list[dict[str, Any]], overrides: dict[str, Any], 
       <button class="pub-tab" type="button" data-pub-tab="co" aria-pressed="false">{e(labels['publications_co'])} ({len(co_items)})</button>
     </div>
     <p class="lead-legend">{e(labels['lead_star_note'])}</p>
+    {if_note}
     <div class="pub-panel" data-pub-group="lead">
       <h3 class="pub-print-heading">{e(labels['publications_lead'])} ({len(lead_items)})</h3>
       <ul class="publication-list">{lead_html}</ul>
@@ -238,7 +300,9 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
     prefix = "" if is_ko else "../"
     language_href = "en/" if is_ko else "../"
     pdf_name = "richul-oh-cv-ko.pdf" if is_ko else "richul-oh-cv-en.pdf"
-    works = orcid.get("works") or []
+    works = all_works()
+    metrics_path = CONTENT / "journal_metrics.json"
+    metrics = load_json(metrics_path).get("journals", {}) if metrics_path.exists() else {}
     address = profile["contact"]["address_ko" if is_ko else "address_en"]
     sync_date = str(orcid.get("last_synced_utc") or "").split("T")[0]
     generated = build_date()
@@ -293,7 +357,7 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
     description = cv["bio"]
     page_title = f'{cv["name"]} — {cv["role"]}'
     publications_total = e(labels["publications_total"].replace("{count}", str(len(works))))
-    publications_markup = publication_section(works, overrides, labels)
+    publications_markup = publication_section(works, overrides, labels, metrics, is_ko)
 
     base_url = str(profile.get("site", {}).get("base_url") or "").rstrip("/")
     canonical_path = "/" if is_ko else "/en/"
