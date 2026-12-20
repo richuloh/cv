@@ -267,14 +267,14 @@ def publication_charts(
             "years": "연도별 논문 수",
             "jif": "Impact Factor 분포",
             "jif_sub": "점 하나가 논문 한 편 · 구간 폭 1",
-            "hint": "막대나 점에 마우스를 올리면 요약이 보이고, 클릭하면 해당 논문 정보가 아래에 나타납니다.",
+            "hint": "막대나 점에 마우스를 올리면 요약이 보이고, 클릭하면 해당 논문 정보가 아래에 나타납니다. 클릭한 항목만 진하게 남고 나머지는 흐려지며, 다시 클릭하면 원래대로 돌아옵니다.",
         }
         if is_ko
         else {
             "years": "Publications per year",
             "jif": "Impact Factor distribution",
             "jif_sub": "One dot per paper · bin width 1",
-            "hint": "Hover a bar or dot for a summary; click it to list the papers below.",
+            "hint": "Hover a bar or dot for a summary; click it to list the papers below. The selection stays solid while the rest fades; click again to reset.",
         }
     )
     data = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
